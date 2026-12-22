@@ -1,0 +1,5 @@
+﻿  Source.c
+C:\Users\Артем\Desktop\Учеба\Программирование\Apps\Lab_18\Lab_18\Source.c(115,15): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Артем\Desktop\Учеба\Программирование\Apps\Lab_18\Lab_18\Source.c(263,9): warning C4098: HomeWork: функция типа "void", возвращающая значение
+C:\Users\Артем\Desktop\Учеба\Программирование\Apps\Lab_18\Lab_18\Source.c(270,9): warning C4098: HomeWork: функция типа "void", возвращающая значение
+  Lab_18.vcxproj -> C:\Users\Артем\Desktop\Учеба\Программирование\Apps\Lab_18\x64\Debug\Lab_18.exe
